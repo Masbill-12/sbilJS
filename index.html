@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>LoginPageJS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Selamat Datang</h2>
+        <p class="subtitle">Silahkan <i>Login</i> untuk melanjutkan</p>
+        <input 
+            type="text" 
+            id="username" 
+            placeholder="Username"
+            onkeyup="cekInput()"
+        >
+        <input 
+            type="password" 
+            id="password" 
+            placeholder="Password"
+        >
+        <button onclick="login()">Login</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
