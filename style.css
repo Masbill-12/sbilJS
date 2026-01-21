@@ -44,21 +44,34 @@ input:focus {
     outline: none;
     border-color: #c33764;
 }
-@media (max-width: 450px) {
-  html {
-    font-size: 55%;
-  }
-}
-
+/* Laptop */
 @media (max-width: 1366px) {
   html {
     font-size: 75%;
   }
 }
 
-@media (max-width: 758px) {
+/* Tablet */
+@media (max-width: 768px) {
   html {
     font-size: 62.5%;
+  }
+
+  .login {
+    width: 320px;
+    padding: 30px;
+  }
+}
+
+/* Mobile Phone */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  .login {
+    width: 90%;
+    padding: 20px;
   }
 }
 
