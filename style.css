@@ -1,49 +1,73 @@
+/* RESET */
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
 }
 
+/* BODY */
 body {
-    font-family: "Segoe UI", sans-serif;
-    background: linear-gradient(135deg, #1d2671, #c33764);
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
+/* LOGIN CONTAINER */
 .login-container {
-    background-color: #ffffff;
-    width: 320px;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
-    text-align: center;
+  background-color: #ffffff;
+  width: 320px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  text-align: center;
 }
 
 .login-container h2 {
-    margin-bottom: 5px;
-    color: #333;
+  margin-bottom: 5px;
+  color: #333;
 }
 
 .subtitle {
-    font-size: 14px;
-    color: #777;
-    margin-bottom: 25px;
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
 }
 
 input {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    font-size: 14px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
 }
 
 input:focus {
-    outline: none;
-    border-color: #c33764;
+  outline: none;
+  border-color: #c33764;
 }
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #c33764;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #a72b54;
+}
+
+/* ===================== */
+/* MEDIA QUERIES */
+/* ===================== */
+
 /* Laptop */
 @media (max-width: 1366px) {
   html {
@@ -57,9 +81,9 @@ input:focus {
     font-size: 62.5%;
   }
 
-  .login {
-    width: 320px;
-    padding: 30px;
+  .login-container {
+    width: 360px;
+    padding: 35px;
   }
 }
 
@@ -69,24 +93,9 @@ input:focus {
     font-size: 55%;
   }
 
-  .login {
+  .login-container {
     width: 90%;
-    padding: 20px;
+    padding: 25px;
+    border-radius: 10px;
   }
-}
-
-button {
-    width: 100%;
-    padding: 12px;
-    background-color: #c33764;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background-color: #a72b54;
 }
